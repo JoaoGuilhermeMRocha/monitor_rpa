@@ -178,7 +178,7 @@
   }
 
   function logoSlot(variante) {
-    return '<span class="logo-slot' + (variante ? ' logo-slot--' + variante : '') + '" title="Espaço reservado: coloque aqui o arquivo oficial do logo Sicredi (assets/marca/)">' +
+    return '<span class="logo-slot' + (variante ? ' logo-slot--' + variante : '') + '" title="Espaço reservado: coloque aqui o arquivo oficial do logo do cliente (assets/marca/)">' +
       '<span class="logo-slot__simbolo" aria-hidden="true"></span><span class="logo-slot__texto">Logo oficial</span></span>';
   }
 

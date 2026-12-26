@@ -1,4 +1,4 @@
-/* V1 · Manual 100%: fundo branco, Verde Sicredi protagonista, Exo 2 itálico nos títulos,
+/* V1 · Manual 100%: fundo branco, Verde da marca protagonista, Exo 2 itálico nos títulos,
    box da marca (um canto reto, três arredondados) e só cores da paleta oficial nos estados. */
 :root {
   --fundo: #ffffff;
@@ -39,7 +39,7 @@
 .logo-slot--positivo { color: #146E37; }
 .topo__produto { color: #146E37; }
 
-/* A faixa de situação é o box verde da marca: degradê do verde-escuro ao Verde Sicredi. */
+/* A faixa de situação é o box verde da marca: degradê do verde-escuro ao verde da marca. */
 .faixa {
   padding: 14px;
   background: linear-gradient(90deg, #146E37 0%, #3FA110 100%);
